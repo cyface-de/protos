@@ -36,7 +36,7 @@ plugins {
   id 'maven-publish'
   //noinspection SpellCheckingInspection
   id 'com.gradleup.shadow' version '8.3.11'
-  id 'com.google.protobuf' version '0.9.6'
+  id 'com.google.protobuf' version '0.10.1'
 }
 
 group = 'de.cyface'
