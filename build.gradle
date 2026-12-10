@@ -52,7 +52,7 @@ tasks.withType(JavaCompile) {
 ext {
   commonsLangVersion = '3.21.0'
   gradleWrapperVersion = '8.14.6'
-  protobufVersion = '3.25.9'
+  protobufVersion = '4.37.0'
 
   // Versions of testing dependencies
   junitVersion = '5.14.4'
